@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UAS Automation Suite">
+    <test name="End to End Testing Demoblaze">
+        <classes>
+            <class name="com.praktikum.testing.otomation.test.LoginTest"/>
+            <class name="com.praktikum.testing.otomation.test.CartTest"/>
+            <class name="com.praktikum.testing.otomation.test.CheckoutTest"/>
+            <class name="com.praktikum.testing.otomation.test.NegativeTest"/>
+        </classes>
+    </test>
+</suite>

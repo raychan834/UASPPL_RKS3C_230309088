@@ -1,4 +1,4 @@
-package com.praktikum.testing.otomation.pages;
+package com.praktikum.testing.otomation.utils;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
